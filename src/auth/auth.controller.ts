@@ -19,6 +19,7 @@ export class AuthController {
 
   @Post('logout')
   logout(): { message: string } {
+    // Client should clear user's session
     return { message: 'Logged out successfully' };
   }
 }
